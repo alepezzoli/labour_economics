@@ -1,2 +1,2 @@
-# labour_economics
+# labour-economics
 Datasets (.dta) and replication instructions (.do)
